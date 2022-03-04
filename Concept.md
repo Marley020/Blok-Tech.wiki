@@ -1,11 +1,11 @@
 Welcome to the Blok-Tech wiki!
 
-# Ideas & Concept
+* # Ideas & Concept
 
-# Job Stories
+* # Job Stories
 
-# Requirements
+* # Requirements
 
-# Interface
+* # Interface
 
-# Design & Styling
+* # Design & Styling
